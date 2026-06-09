@@ -2,6 +2,8 @@
 # This is a YAML-formatted file.
 # Declare variables to be passed into your templates.
 
+# During a load-shed the operator is held at 0 out-of-band; setting this knob on a
+# helm upgrade keeps it pinned instead of re-rendering 1 and unpausing as a side effect.
 # -- The number of the pod replicas for the Steward controller.
 replicaCount: 1
 
